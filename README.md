@@ -42,7 +42,7 @@ gitrun is a normal Python package with no runtime dependencies on Python 3.11+.
 On Python 3.10 it installs `tomli` to read `pyproject.toml`.
 
 ```bash
-git clone <this repo> gitrun
+git clone https://github.com/dontman-tech/Gitrun gitrun
 cd gitrun
 pip install .
 ```
